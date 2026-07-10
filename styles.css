@@ -1,0 +1,27 @@
+.writer-word-count-statusbar {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 0 4px;
+	cursor: pointer;
+	user-select: none;
+}
+
+.writer-word-count-statusbar:hover {
+	opacity: 0.8;
+}
+
+.writer-word-count-statusbar .wwc-value {
+	font-weight: var(--font-semibold);
+	color: var(--text-accent);
+}
+
+.writer-word-count-statusbar .wwc-label {
+	color: var(--text-muted);
+	font-size: 0.85em;
+}
+
+.writer-word-count-statusbar .wwc-separator {
+	color: var(--text-faint);
+	margin: 0 2px;
+}

@@ -1,0 +1,10 @@
+{
+	"id": "writer-word-count",
+	"name": "Writer Word Count",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Show accurate Chinese novel word count aligned with online writing platforms. Counts Chinese characters, Chinese punctuation, and English words separately.",
+	"author": "彼岸奈络",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}
